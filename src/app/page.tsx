@@ -51,6 +51,16 @@ export default function HomePage() {
             ))}
           </ul>
           <p className="mt-10 text-center text-xs text-slate-500">Built with Next.js by Ajay Kumar. No external services — everything runs in your browser.</p>
+          <p className="mt-4 text-center">
+            <a
+              href="https://buymeachai.in/kumarajay27"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full bg-linear-to-br from-amber-400 to-orange-500 px-3.5 py-1.5 text-sm font-bold text-amber-950 shadow-sm shadow-orange-500/30 transition hover:-translate-y-px hover:shadow-md hover:shadow-orange-500/40"
+            >
+              <span aria-hidden="true">☕</span> Buy me a chai
+            </a>
+          </p>
         </div>
       </section>
     </>
